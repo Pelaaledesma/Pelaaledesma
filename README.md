@@ -2,25 +2,32 @@
   <img src="assets/banner.svg" alt="N3KØP · Cybersecurity, web tools, signals" width="100%">
 </p>
 
-<h3 align="center">🛡️ Ciberseguridad · 💻 Desarrollo web · 📡 Radio SDR</h3>
+<h1 align="center">Hola, soy Cristian Matias Ledesma 👋</h1>
+
+<h3 align="center">🛡️ Ciberdefensa · 🔍 Forense digital · 🤖 IA · 💻 Desarrollo</h3>
+
+<p align="center">📍 Río Grande, Tierra del Fuego, Argentina</p>
 
 <p align="center">
   <img alt="Visitas" src="https://komarev.com/ghpvc/?username=Pelaaledesma&label=visitas&color=14f0fa&style=flat-square">
   <img alt="Seguidores" src="https://img.shields.io/github/followers/Pelaaledesma?label=seguidores&color=26c6da&style=flat-square">
-  <img alt="Repos públicos" src="https://img.shields.io/badge/proyectos-3-ffb547?style=flat-square">
 </p>
 
 ---
 
 ## 🧠 Sobre mí
 
-Me dedico a la **ciberseguridad** y armo herramientas para que el trabajo diario sea más rápido: guías de referencia que se abren en el medio de una investigación o de un test y te dan el comando, la query o el paso que necesitás en segundos.
+Estudiante de la **Licenciatura en Ciberdefensa** (UNDEF / FADENA) y diplomado en **Gestión de la Ciberdefensa**. Mi enfoque está en la intersección entre la **ciberseguridad defensiva**, la **informática forense**, la **inteligencia artificial** y el **desarrollo de software**.
 
-Mantengo dos guías hermanas, una para el lado **defensivo (SOC)** y otra para el **ofensivo (red team)**, y suelo hacerlas estáticas y sin backend para que sean rápidas y fáciles de desplegar. También construyo herramientas de otro tipo, como un entrenador interactivo de balizamiento marítimo.
+Además de estudiar, construyo guías y herramientas para el trabajo diario del analista: referencias que se abren en medio de una investigación o de un test y te dan el comando, la query o el paso que necesitás en segundos.
 
-Fuera de la pantalla me gusta la **radio definida por software (SDR)**: WebSDR, OpenWebRX y receptores sobre Raspberry Pi.
+---
 
-<!-- Editá estos párrafos con tu propia historia: profesión, años de experiencia, qué estás aprendiendo. -->
+## 🛡️ Enfoque y formación
+
+- **Ciberdefensa y forense digital:** Sistemas Operativos, Informática Forense, Respuesta ante Incidentes (ITU Academy) y Ciberseguridad (CUC 2026).
+- **IA y ciencia de datos:** formación en Python, análisis de datos y aprendizaje automático. Participante del programa *GCI World* de la Universidad de Tokio.
+- **Proyectos destacados:** desarrollo y mantenimiento de **anguila-assist**.
 
 ---
 
@@ -42,13 +49,19 @@ Fuera de la pantalla me gusta la **radio definida por software (SDR)**: WebSDR, 
 
 ## 🛠️ Tecnologías y herramientas
 
-### ⚙️ Tecnologías principales
+### ⚙️ Lenguajes, datos e infraestructura
 
 <p>
-  <img alt="Tecnologías" src="https://skillicons.dev/icons?i=react,ts,js,html,css,vite,tailwind,nodejs,git,github&theme=dark">
+  <img alt="Lenguajes e infraestructura" src="https://skillicons.dev/icons?i=py,pytorch,numpy,pandas,docker,linux,git,github&theme=dark">
 </p>
 
-### 🧰 Plataformas y estándares con los que trabajo
+### 🌐 Desarrollo web
+
+<p>
+  <img alt="Desarrollo web" src="https://skillicons.dev/icons?i=react,ts,js,html,css,vite,tailwind,nodejs&theme=dark">
+</p>
+
+### 🧰 Plataformas y estándares de ciberdefensa
 
 <p>
   <img alt="MITRE ATT&CK" src="https://img.shields.io/badge/MITRE-ATT%26CK-e11d48?style=flat-square">
@@ -59,8 +72,15 @@ Fuera de la pantalla me gusta la **radio definida por software (SDR)**: WebSDR, 
   <img alt="Wazuh" src="https://img.shields.io/badge/Wazuh-SIEM-3595f0?style=flat-square">
   <img alt="TheHive" src="https://img.shields.io/badge/TheHive-5-f5b700?style=flat-square">
   <img alt="Active Directory" src="https://img.shields.io/badge/Active%20Directory-0078d4?style=flat-square">
-  <img alt="Render" src="https://img.shields.io/badge/Render-46e3b7?style=flat-square&logo=render&logoColor=black">
 </p>
+
+**Especialidad:** análisis forense digital, respuesta a incidentes y gestión de ciberdefensa.
+
+---
+
+## 🎯 Objetivos
+
+Seguir profundizando en el desarrollo de herramientas de automatización y análisis inteligente aplicadas a la ciberseguridad, y colaborar en proyectos open source relacionados con defensa digital y ciencia de datos.
 
 ---
 
