@@ -27,7 +27,7 @@ Además de estudiar, construyo guías y herramientas para el trabajo diario del 
 
 - **Ciberdefensa y forense digital:** Sistemas Operativos, Informática Forense, Respuesta ante Incidentes (ITU Academy) y Ciberseguridad (CUC 2026).
 - **IA y ciencia de datos:** formación en Python, análisis de datos y aprendizaje automático. Participante del programa *GCI World* de la Universidad de Tokio.
-- **Proyectos destacados:** desarrollo y mantenimiento de **anguila-assist**.
+- **Proyectos destacados:** desarrollo de una plataforma de auditoria, con generación de reportes.
 
 ---
 
